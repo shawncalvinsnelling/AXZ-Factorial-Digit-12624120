@@ -1,0 +1,8 @@
+{
+  "digit_sequence": "12624120",
+  "max_absolute_final_bit_length": 24,
+  "max_absolute_value": 12624120,
+  "max_value": 12624120,
+  "min_value": -2624119,
+  "python_arbitrary_precision_required": true
+}
